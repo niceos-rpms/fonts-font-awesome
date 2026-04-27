@@ -1,0 +1,131 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:fortawesome:font-awesome:*:*:*:*:*:*:*:*",
+      "reason": "github FortAwesome/Font-Awesome"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:fonts-font-awesome:fonts-font-awesome:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Obsoletes": [
+      "fonts-ttf-fontawesome < 4.7.0-1",
+      "fonts-ttf-fontawesome-web < 4.7.0-1"
+    ],
+    "Provides": [
+      "fonts-ttf-fontawesome = 4.7.0-1",
+      "fonts-ttf-fontawesome-web = 4.7.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/fonts-font-awesome@4.7.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fba83148d5d827e24529e5aac74c80c6c2dbe32b8de21ae02877762c67cf7cbc",
+  "metadata_format": 2,
+  "package_dir": "fonts-font-awesome",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/fonts-font-awesome.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v4.7.0.tar.gz",
+        "gost12": "0d52363a1ab5bb7fa196ea3ef3e5fcf68c1118b9ca3e18be88756bb46a37ede3",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v4.7.0.tar.gz",
+        "remote_url": "https://github.com/FortAwesome/Font-Awesome/archive/refs/tags/v4.7.0.tar.gz",
+        "sha256": "de512ba0e1dead382bbfce372cde74b3f18971d876fffb635ee9333f0db05d43",
+        "size": 2672776,
+        "token": "https://github.com/FortAwesome/Font-Awesome/archive/refs/tags/v4.7.0.tar.gz",
+        "wanted": "v4.7.0.tar.gz"
+      },
+      {
+        "dst_name": "fontawesome-fonts-fontconfig.conf",
+        "gost12": "96bca17a166324e0bc0ecd1588603231fabd87590c61b1c2c7676cfafcb8b20a",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "fontawesome-fonts-fontconfig.conf",
+        "remote_url": null,
+        "sha256": "d3bb1226f75c9449df040a5bf1cc4114430c797a502b0513dcbf7f7f52365da5",
+        "size": 335,
+        "token": "fontawesome-fonts-fontconfig.conf",
+        "wanted": "fontawesome-fonts-fontconfig.conf"
+      },
+      {
+        "dst_name": "README-Trademarks.txt",
+        "gost12": "c328f2054c2055b91d47b850e91192bfb1935fd522e03ddf66fcce057a54fe35",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "README-Trademarks.txt",
+        "remote_url": null,
+        "sha256": "8773f8666357f0302351db5b41e6fb34fcc65b435fe367411731aa3c47edf63c",
+        "size": 2948,
+        "token": "README-Trademarks.txt",
+        "wanted": "README-Trademarks.txt"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 3,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.7.0-1",
+    "gost12": "1d9fc202786bac0ba67212d90f7975b0a977283f31f6e16ec88298721b79211e",
+    "license": "OFL-1.1 AND MIT",
+    "name_tag": "fonts-font-awesome",
+    "preprocessed_sha256": "dd8ea0758e32177c3636d47791c8037e6da5e59dd950002f0ddb6c9f237b2d7f",
+    "release": "1",
+    "sha256": "917aa54972eac79f2ac3b542551a9e0dd769756755287a0bcec7a7cf95bba791",
+    "summary": "Iconic font set, web assets",
+    "url": "https://fontawesome.com/v4/",
+    "version": "4.7.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "FortAwesome/Font-Awesome"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "fontawesome.com",
+      "github.com"
+    ]
+  }
+}

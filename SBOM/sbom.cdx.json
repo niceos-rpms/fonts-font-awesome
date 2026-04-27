@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://fontawesome.com/v4/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1 AND MIT"
+          }
+        }
+      ],
+      "name": "fonts-font-awesome",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "fonts-font-awesome"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.7.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "917aa54972eac79f2ac3b542551a9e0dd769756755287a0bcec7a7cf95bba791"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fba83148d5d827e24529e5aac74c80c6c2dbe32b8de21ae02877762c67cf7cbc"
+        }
+      ],
+      "purl": "pkg:rpm/fonts-font-awesome@4.7.0-1",
+      "type": "library",
+      "version": "4.7.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "de512ba0e1dead382bbfce372cde74b3f18971d876fffb635ee9333f0db05d43"
+        }
+      ],
+      "name": "v4.7.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/FortAwesome/Font-Awesome/archive/refs/tags/v4.7.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v4.7.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d3bb1226f75c9449df040a5bf1cc4114430c797a502b0513dcbf7f7f52365da5"
+        }
+      ],
+      "name": "fontawesome-fonts-fontconfig.conf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "fontawesome-fonts-fontconfig.conf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fontawesome-fonts-fontconfig.conf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8773f8666357f0302351db5b41e6fb34fcc65b435fe367411731aa3c47edf63c"
+        }
+      ],
+      "name": "README-Trademarks.txt",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "README-Trademarks.txt"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "README-Trademarks.txt"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://fontawesome.com/v4/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1 AND MIT"
+          }
+        }
+      ],
+      "name": "fonts-font-awesome",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "fonts-font-awesome"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.7.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "917aa54972eac79f2ac3b542551a9e0dd769756755287a0bcec7a7cf95bba791"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fba83148d5d827e24529e5aac74c80c6c2dbe32b8de21ae02877762c67cf7cbc"
+        }
+      ],
+      "purl": "pkg:rpm/fonts-font-awesome@4.7.0-1",
+      "type": "library",
+      "version": "4.7.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
